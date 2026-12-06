@@ -23,3 +23,6 @@ progress.json
 find_hidden_kenou_100k.py
 goraggio_*
 kenou_*
+
+.chrome_debug_verify/
+.chrome_remote_verify/
